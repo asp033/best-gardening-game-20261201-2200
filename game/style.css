@@ -1,0 +1,31 @@
+/* Dewfall Garden — page chrome around the canvas. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #2e3d24;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+
+main {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+canvas#game {
+  display: block;
+  width: 1280px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  cursor: none;
+  background: #8fbf6a;
+}
+
+p.help {
+  color: #d8e8c8;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 10px 4px 0;
+}
